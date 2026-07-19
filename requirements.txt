@@ -1,0 +1,20 @@
+# Data manipulation and analysis
+pandas
+numpy
+
+# Machine learning and evaluation
+scikit-learn
+scipy
+imbalanced-learn
+
+# Natural language processing
+nltk
+
+# Visualization
+matplotlib
+seaborn
+
+# Interactive environment
+jupyter
+notebook
+tqdm
