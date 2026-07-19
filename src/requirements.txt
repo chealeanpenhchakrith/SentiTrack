@@ -1,8 +1,0 @@
-# Core dependencies for SentiTrack
-numpy
-pandas
-matplotlib
-seaborn
-scikit-learn
-nltk
-imbalanced-learn
